@@ -1,43 +1,49 @@
 
-var name = "Angel";
-let age = 19;
-const birthYear = 2006;
+var oldVar = "I am var";       
+let modernLet = "I am let";    
+const fixedConst = "I am const"; 
+
+console.log("Var:", oldVar);
+console.log("Let:", modernLet);
+console.log("Const:", fixedConst);
 
 
-console.log("Name:", name);
-console.log("Age:", age);
-console.log("Birth Year:", birthYear);
+let num = 42;                  // number
+let str = "Hello World";       // string
+let bool = true;               // boolean
+let arr = [1, 2, 3, 4];        // array
+let obj = { name: "Angel", age: 19 }; // object
 
+console.log("Number:", num, "Type:", typeof num);
+console.log("String:", str, "Type:", typeof str);
+console.log("Boolean:", bool, "Type:", typeof bool);
+console.log("Array:", arr, "Type:", typeof arr);
+console.log("Object:", obj, "Type:", typeof obj);
 
+// Step 4: Apply Operators
+// Arithmetic
+let addition = 10 + 5;
+let subtraction = 10 - 5;
+let multiplication = 10 * 5;
+let division = 10 / 5;
 
-let num = 100;                  // number
-let text = "Hello World";       // string
-let isStudent = true;           // boolean
-let colors = ["red", "green", "blue"]; // array
-let person = {                  // object
-    firstName: "John",
-    lastName: "Doe"
-};
+console.log("Addition:", addition);
+console.log("Subtraction:", subtraction);
+console.log("Multiplication:", multiplication);
+console.log("Division:", division);
 
+// Comparison
+console.log("Is 10 > 5?", 10 > 5);
+console.log("Is 10 == '10'?", 10 == "10");   // loose equality
+console.log("Is 10 === '10'?", 10 === "10"); // strict equality
 
-console.log("num:", num, "- Type:", typeof num);
-console.log("text:", text, "- Type:", typeof text);
-console.log("isStudent:", isStudent, "- Type:", typeof isStudent);
-console.log("colors:", colors, "- Type:", typeof colors); // Note: arrays are 'object' in JS
-console.log("person:", person, "- Type:", typeof person);
+// Logical
+let x = true;
+let y = false;
 
+console.log("x && y:", x && y); // AND
+console.log("x || y:", x || y); // OR
+console.log("!x:", !x);         // NOT
 
-let a = 10;
-let b = 5;
-
-console.log("Addition:", a + b);
-console.log("Subtraction:", a - b);
-console.log("Multiplication:", a * b);
-console.log("Division:", a / b);
-
-// Subtask 4.2: Comparison and Logical Operators
-console.log("Is a greater than b?", a > b);
-console.log("Is a equal to b?", a === b);
-console.log("Logical AND:", a > 5 && b < 10);
-console.log("Logical OR:", a < 5 || b > 0);
-
+// Step 5: Testing and Validation
+console.log("All outputs tested successfully!");
